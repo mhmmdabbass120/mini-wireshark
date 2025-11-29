@@ -1,0 +1,15 @@
+I've prepared everything. Run these commands in order:
+
+1. git add -A
+2. git commit -m "Complete Mini Wireshark project"
+3. git branch -M main
+4. git push -u origin main
+
+If the repository doesn't exist on GitHub yet, create it first at:
+https://github.com/new
+Name: mini-wireshark
+
+If push asks for credentials:
+Username: mhmmdabbass120
+Password: Use Personal Access Token from https://github.com/settings/tokens
+

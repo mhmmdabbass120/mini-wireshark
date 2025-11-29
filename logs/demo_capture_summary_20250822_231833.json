@@ -1,0 +1,19 @@
+{
+  "total_packets": 4,
+  "total_alerts": 1,
+  "protocol_distribution": {
+    "TCP": 1,
+    "DNS": 1,
+    "HTTP": 1,
+    "ARP": 1
+  },
+  "alert_severity_distribution": {
+    "MEDIUM": 1
+  },
+  "top_source_ips": {
+    "192.168.1.100": 3,
+    "192.168.1.1": 1
+  },
+  "capture_duration": "0:00:00.001000",
+  "generated_at": "2025-08-22T23:18:33.539372"
+}

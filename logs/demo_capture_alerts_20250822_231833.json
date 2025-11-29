@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "created": "2025-08-22T23:18:33.259709",
+    "format": "json",
+    "version": "1.0",
+    "last_updated": "2025-08-22T23:18:33.373739",
+    "alert_count": 1
+  },
+  "alerts": [
+    {
+      "type": "Demo Alert",
+      "severity": "MEDIUM",
+      "message": "Demo alert for packet 2",
+      "timestamp": "2025-08-22 23:18:33"
+    }
+  ]
+}
